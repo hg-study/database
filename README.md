@@ -63,39 +63,39 @@
     - [내장 함수](./MySQL/05_Function/01BuiltIn.sql)
     - [파일 업로드와 다운로드](./MySQL/06_File/01UploadDownload.sql)
 
-#### INDEX
+#### INDEX로 검색 속도 높이기
 - [Index 이론](./MySQL/Theory/09Index.md)
     - [INDEX](./MySQL/07_Index/01Index.sql)
 
-#### JOIN
+#### JOIN으로 테이블 연결
 - [Join 이론](./MySQL/Theory/10Join.md)
     - [JOIN](./MySQL/08_Join/01Join.sql)
 
-#### VIEW
+#### VIEW로 조회 결과 저장
 - [View 이론](./MySQL/Theory/11View.md)
     - [VIEW](./MySQL/09_View/01View.sql)
 
-#### JSON
+#### JSON 데이터 다루기
 - [Json 이론](./MySQL/Theory/12Json.md)
     - [JSON](./MySQL/10_Json/01Json.sql)
 
-#### PIVOT
+#### PIVOT으로 행을 열로 바꾸기
 - [Pivot 이론](./MySQL/Theory/13Pivot.md)
     - [PIVOT](./MySQL/11_Pivot/01Pivot.sql)
 
-#### Procedure
+#### 프로시저로 SQL 묶음 실행
 - [Procedure 이론](./MySQL/Theory/14Procedure.md)
     - [Procedure](./MySQL/12_Procedure/01Procedure.sql)
 
-#### Transaction
+#### 트랜잭션과 rollback
 - [Transaction 이론](./MySQL/Theory/15Transaction.md)
     - [Transaction](./MySQL/13_Transaction/01Transaction.sql)
 
-#### Exception
+#### 예외 처리와 오류 로그
 - [Exception 이론](./MySQL/Theory/16Exception.md)
     - [EXCEPTION](./MySQL/14_Exception/01Exception.sql)
 
-#### Trigger
+#### Trigger로 자동 실행
 - [Trigger 이론](./MySQL/Theory/17Trigger.md)
     - [TRIGGER](./MySQL/15_Trigger/01Trigger.sql)
 
