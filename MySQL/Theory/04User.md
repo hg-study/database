@@ -2,7 +2,9 @@
 
 ### 사용자 계정
 
-> DB 사용자는 `이름@접속 위치`로 구분한다. `localhost`는 같은 컴퓨터에서만, `%`는 모든 IP에서 접속할 수 있다. 계정 정보는 `mysql` DB의 `user` 테이블에 저장된다. Workbench에서는 Administration의 Users and Privileges에서 관리한다.
+> DB 사용자는 `이름@접속 위치`로 구분한다. `localhost`는 같은 컴퓨터에서만, `%`는 모든 IP에서 접속한다.
+
+계정 정보는 `mysql` DB의 `user` 테이블에 저장되고, Workbench에서는 `Users and Privileges`에서 관리한다.
 
 <br>
 
@@ -15,9 +17,13 @@
 
 <br>
 
+새 쿼리 탭 버튼을 눌러 쿼리 창을 연다.
+
 ![](../../.github/images/MySQL/UserIcon.png)
 
 <br>
+
+`mysql` DB의 `user` 테이블을 조회해 계정과 권한을 확인한다.
 
 ![](../../.github/images/MySQL/UserAccountQuery.png)
 
@@ -30,7 +36,9 @@
 
 ### 권한
 
-> `grant`로 권한을 주고 `revoke`로 회수한다. 권한 대상은 `DB명.테이블명`으로 지정하고 `DB명.*`은 DB 전체다.
+> `grant`로 권한을 주고 `revoke`로 회수한다.
+
+대상은 `DB명.테이블명`으로 지정하며 `DB명.*`은 DB 전체다.
 
 <br>
 

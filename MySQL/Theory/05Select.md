@@ -14,7 +14,9 @@
 
 ### SELECT
 
-> `select`는 테이블에서 원하는 열과 행을 조회한다. 열은 `select` 뒤에, 행은 `where` 조건절로 고른다. `as`로 열 이름에 별칭을 붙이고 `concat()`으로 열을 합쳐 출력할 수 있다.
+> `select`는 테이블에서 원하는 열과 행을 조회한다.
+
+행은 `where`로 고르고, `as`는 열에 별칭을 붙이며 `concat()`은 열을 합친다.
 
 <br>
 
@@ -43,7 +45,9 @@ select concat(mobile1,'-',mobile2) as '연락처' from usertbl;         -- 열 �
 
 ### 서브쿼리
 
-> 쿼리 안에 쓰는 또 다른 쿼리다. 괄호로 감싸 `where` 조건의 값으로 사용한다. 결과가 여러 행이면 `all`, `any`와 함께 비교한다.
+> 서브쿼리는 쿼리 안에 괄호로 넣어 쓰는 쿼리다.
+
+결과가 여러 행이면 `all`, `any`와 함께 비교한다.
 
 <br>
 
@@ -89,7 +93,7 @@ select * from usertbl where height > (select height from usertbl where name='김
 
 ### GROUP BY
 
-> 같은 값을 가진 행을 하나로 묶어 집계 함수로 계산한다. `group by`로 묶은 결과의 조건은 `where`가 아니라 `having`으로 지정한다.
+> `group by`는 값이 같은 행을 묶어 집계한다. 묶은 결과의 조건은 `having`에 쓴다.
 
 <br>
 

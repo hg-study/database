@@ -2,7 +2,7 @@
 
 ### 제약조건
 
-> 테이블에 들어가는 데이터가 지켜야 할 규칙이다. 규칙에 맞지 않는 값은 입력되지 않아 데이터의 정확성을 지킨다.
+> 제약조건은 테이블에 들어가는 데이터가 지켜야 할 규칙이다.
 
 <br>
 
@@ -33,7 +33,9 @@ alter table tbl_d drop primary key;                                             
 
 ### Foreign Key
 
-> `constraint 이름 foreign key(열) references 부모테이블(열)`로 지정한다. 부모의 값이 바뀌거나 삭제될 때 자식 처리 방식을 옵션으로 정한다.
+> 외래키는 `constraint 이름 foreign key(열) references 부모테이블(열)`로 지정한다.
+
+부모 값이 바뀌거나 지워질 때의 처리는 아래 옵션으로 정한다.
 
 <br>
 
