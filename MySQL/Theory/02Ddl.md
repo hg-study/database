@@ -2,7 +2,7 @@
 
 ### DDL
 
-> DDL(Data Definition Language)은 데이터베이스와 테이블의 구조를 정의하는 SQL이다. `create`(생성), `alter`(수정), `drop`(삭제)가 있다. 데이터가 아니라 구조를 다룬다.
+> DDL(Data Definition Language)은 `create`, `alter`, `drop`으로 DB와 테이블의 구조를 다루는 SQL이다.
 
 <br>
 
@@ -10,7 +10,7 @@
 
 ### DB 생성과 삭제
 
-> DB는 테이블을 담는 그릇(스키마)이다. 명령어(`create database`)나 Workbench 메뉴로 만든다.
+> DB(스키마)는 명령어나 Workbench 메뉴로 만들고 지운다.
 
 <br>
 
@@ -23,13 +23,15 @@
 
 **Workbench로 생성**
 
-Schemas 영역에서 오른쪽 마우스, Create Schema를 선택하고 이름을 입력한 뒤 Apply를 누른다. 확인 창에서 다시 Apply, Finish를 누르면 목록에 나타난다.
-
 <br>
+
+Schemas의 빈 곳에서 오른쪽 마우스, `Create Schema...`를 선택하고 이름을 넣은 뒤 `Apply`를 누른다.
 
 ![](../../.github/images/MySQL/CreateSchemaMenu.png)
 
 <br>
+
+실행될 SQL을 확인하고 `Apply`, `Finish`를 누른다.
 
 ![](../../.github/images/MySQL/CreateSchemaApply.png)
 
@@ -38,13 +40,19 @@ Schemas 영역에서 오른쪽 마우스, Create Schema를 선택하고 이름�
 
 **Workbench로 삭제**
 
+지울 DB에서 오른쪽 마우스, `Drop Schema...`를 선택한다.
+
 ![](../../.github/images/MySQL/DropSchemaMenu.png)
 
 <br>
 
+`Drop Now`를 누른다.
+
 ![](../../.github/images/MySQL/DropSchemaConfirm.png)
 
 <br>
+
+목록에서 사라지고 Output에 `DROP DATABASE`가 남는다.
 
 ![](../../.github/images/MySQL/DropSchemaResult.png)
 
@@ -55,7 +63,9 @@ Schemas 영역에서 오른쪽 마우스, Create Schema를 선택하고 이름�
 
 ### 테이블 생성
 
-> 테이블은 컬럼(열)과 자료형, 제약조건을 정해 만든다. `primary key`(PK)는 행을 구분하는 유일한 값이다. 이미 `use`로 DB를 선택했다면 `DB명.`은 생략할 수 있다.
+> 테이블은 컬럼마다 자료형과 제약조건을 정해 만든다. `primary key`(PK)는 행을 구분하는 값이다.
+
+`use`로 DB를 선택했다면 `DB명.`은 생략한다.
 
 <br>
 
@@ -72,21 +82,31 @@ desc tbl_user;
 
 <br>
 
+`Tables`에서 오른쪽 마우스, `Create Table...`을 선택한다.
+
 ![](../../.github/images/MySQL/CreateTableMenu.png)
 
 <br>
+
+테이블 이름과 컬럼, 자료형을 넣고 PK를 체크한 뒤 `Apply`를 누른다.
 
 ![](../../.github/images/MySQL/CreateTableForm.png)
 
 <br>
 
+만들어진 `CREATE TABLE` 문을 확인하고 `Apply`를 누른다.
+
 ![](../../.github/images/MySQL/CreateTableApply.png)
 
 <br>
 
+Schemas에 `tbl_user`가 생긴다.
+
 ![](../../.github/images/MySQL/TableCreated.png)
 
 <br>
+
+조회하면 아직 데이터가 없는 빈 테이블이다.
 
 ![](../../.github/images/MySQL/SelectTableData.png)
 
@@ -125,7 +145,7 @@ create table tbl_product(
 
 ### 테이블 수정
 
-> `alter table`로 컬럼을 추가, 수정, 삭제한다. 스패너 아이콘으로 Workbench에서도 수정할 수 있다.
+> `alter table`로 컬럼을 추가, 수정, 삭제한다.
 
 <br>
 
@@ -137,9 +157,13 @@ create table tbl_product(
 
 <br>
 
+스패너 아이콘으로 편집창을 열어 컬럼을 추가하고 `Apply`를 누른다.
+
 ![](../../.github/images/MySQL/AlterTableForm.png)
 
 <br>
+
+컬럼을 지울 때는 오른쪽 마우스, `Delete Selected`를 선택한다.
 
 ![](../../.github/images/MySQL/DeleteColumnMenu.png)
 

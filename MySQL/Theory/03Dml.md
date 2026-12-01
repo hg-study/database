@@ -2,7 +2,7 @@
 
 ### DML
 
-> DML(Data Manipulation Language)은 테이블의 데이터를 넣고 고치고 지우는 SQL이다. `insert`(삽입), `update`(수정), `delete`(삭제)가 있다.
+> DML(Data Manipulation Language)은 `insert`, `update`, `delete`로 데이터를 다루는 SQL이다.
 
 <br>
 
@@ -28,13 +28,17 @@ delete from tbl_user where userid='bbb';
 
 <br>
 
-Workbench에서는 결과 표(Result Grid)에서 값을 직접 입력하거나 행을 오른쪽 마우스로 삭제(Delete Row)한 뒤 Apply한다.
+Workbench의 결과 표(Result Grid)에서도 값을 넣고 지울 수 있다.
 
 <br>
+
+빈 행에 값을 입력하고 `Apply`를 누른다.
 
 ![](../../.github/images/MySQL/InsertRowGrid.png)
 
 <br>
+
+지울 행에서 오른쪽 마우스, `Delete Row(s)`를 선택하고 `Apply`를 누른다.
 
 ![](../../.github/images/MySQL/DeleteRowMenu.png)
 
