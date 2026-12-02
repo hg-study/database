@@ -13,7 +13,9 @@
 
 ### 변수
 
-> 변수는 값을 저장해 두고 재사용하는 이름이다. MySQL에서는 `@이름`으로 쓰고 `set`으로 값을 저장한다. `prepare`로 쿼리를 미리 저장하면 `limit`처럼 변수를 직접 쓸 수 없는 곳에도 값을 넣을 수 있다.
+> 변수는 `@이름`으로 쓰고 `set`으로 값을 넣는다.
+
+`limit`처럼 변수를 바로 쓸 수 없는 곳에는 `prepare`와 `execute`를 쓴다.
 
 <br>
 
@@ -30,7 +32,7 @@ execute sqlQuery01 using @rowcnt;
 
 ### 형변환
 
-> 연산할 때 자료형이 다르면 자료형을 맞추는 작업이다. 시스템이 알아서 바꾸는 자동(암시적) 형변환과 프로그래머가 `cast`로 지정하는 강제(명시적) 형변환이 있다.
+> 형변환은 자료형을 바꾸는 것으로, 자동 형변환과 `cast`를 쓰는 강제 형변환이 있다.
 
 <br>
 
@@ -86,7 +88,9 @@ execute sqlQuery01 using @rowcnt;
 
 ### 파일 업로드와 다운로드
 
-> `longblob` 컬럼에 파일을 저장한다. `load_file()`로 올리고 `into dumpfile`로 내려받는다. 서버 설정 `secure_file_priv`로 지정된 폴더의 파일만 사용할 수 있다.
+> 파일은 `longblob` 컬럼에 저장하며 `load_file()`로 올리고 `into dumpfile`로 내려받는다.
+
+`secure_file_priv`에 지정된 폴더의 파일만 쓸 수 있다.
 
 <br>
 
