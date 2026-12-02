@@ -2,7 +2,9 @@
 
 ### JSON
 
-> JSON은 데이터를 주고받기 위한 텍스트 형식이다. `{}`는 키와 값으로 이뤄진 객체, `[]`는 데이터 목록(배열)이다. MySQL은 `json` 자료형과 JSON 함수를 지원한다. 경로는 `$`로 시작한다(`$.userinfo[2].age`).
+> JSON은 객체 `{}`와 배열 `[]`로 데이터를 표현하는 텍스트 형식이다.
+
+MySQL의 JSON 경로는 `$`로 시작한다(`$.userinfo[2].age`).
 
 <br>
 
@@ -26,7 +28,7 @@ select json_extract(json_data, '$.name') from tbl_json;
 
 <br>
 
-`json_*` 함수는 변수뿐 아니라 테이블의 `json` 컬럼에도 적용할 수 있다. 공공데이터(중구 맛집 179건)를 JSON 배열로 변수에 저장해 `json_search`로 검색하는 연습도 한다.
+`json` 컬럼에도 같은 함수를 쓴다. 연습에서는 공공데이터(중구 맛집 179건)를 변수에 담아 `json_search`로 검색한다.
 
 <br>
 

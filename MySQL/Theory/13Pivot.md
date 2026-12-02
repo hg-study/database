@@ -2,7 +2,9 @@
 
 ### PIVOT
 
-> 피벗은 행(Row) 데이터를 열(Column)로 회전시켜 집계표를 만드는 것이다. MySQL에는 pivot 명령이 없어 `sum(if())` 또는 `count(case when)`과 `group by`로 구현한다.
+> 피벗은 행 데이터를 열로 바꿔 집계표를 만드는 것이다.
+
+MySQL에는 pivot 명령이 없어 `sum(if())`나 `count(case when)`을 `group by`와 함께 쓴다.
 
 <br>
 
