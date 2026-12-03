@@ -2,7 +2,7 @@
 
 ### 백업과 복원
 
-> 백업은 DB의 구조와 데이터를 `.sql` 파일로 내보내는 것이고, 복원은 그 파일을 실행해 되살리는 것이다. 명령어(`mysqldump`)나 Workbench의 Data Export, Data Import로 한다.
+> 백업은 DB의 구조와 데이터를 `.sql` 파일로 내보내는 것이고, 복원은 그 파일을 실행하는 것이다.
 
 <br>
 
@@ -24,38 +24,45 @@
 
 **Workbench**
 
-Navigator의 Management에서 Data Export, Data Import/Restore를 선택한다. 내보낼 스키마와 테이블을 고르고 폴더 또는 단일 파일로 저장한다.
-
 <br>
+
+Navigator의 Management에서 `Data Export`를 선택한다.
 
 ![](../../.github/images/MySQL/ManagementMenu.png)
 
 <br>
 
+스키마를 고르고 `Export to Dump Project Folder`를 선택하면 폴더로 내보낸다.
+
 ![](../../.github/images/MySQL/DataExportScreen.png)
 
 <br>
+
+`Export to Self-Contained File`을 선택하면 파일 하나로 내보낸다.
 
 ![](../../.github/images/MySQL/DataExportOptions.png)
 
 <br>
 
+폴더 방식은 테이블마다 `.sql` 파일이 생긴다.
+
 ![](../../.github/images/MySQL/DumpFiles.png)
 
 <br>
+
+폴더 방식과 파일 방식의 결과다.
 
 ![](../../.github/images/MySQL/DumpFolder.png)
 
 <br>
 
-
-복원은 Data Import에서 폴더(`Import from Dump Project Folder`) 또는 단일 파일(`Import from Self-Contained File`)을 선택한다.
-
-<br>
+복원은 `Data Import/Restore`에서 한다. 폴더는 `Import from Dump Project Folder`를 고르고 `Start Import`를 누른다.
 
 ![](../../.github/images/MySQL/DataImportFolder.png)
 
 <br>
+
+파일 하나는 `Import from Self-Contained File`과 대상 스키마를 고른다.
 
 ![](../../.github/images/MySQL/DataImportFile.png)
 

@@ -2,30 +2,28 @@
 
 ### ERD 모델링
 
-> Workbench의 모델링 기능으로 테이블 관계도(ERD)를 그리고, 그 모델로 DB를 만들거나(Forward Engineer) 기존 DB에서 모델을 만든다(Reverse Engineer). 모델 파일은 `.mwb`다.
+> Workbench에서 테이블 관계도(ERD)를 그려 `.mwb` 파일로 저장한다.
 
 <br>
 
 **새 모델 만들기**
 
-File, New Model로 모델을 만들고 테이블을 추가해 컬럼을 입력한다.
-
 <br>
+
+`File, New Model`로 새 모델을 만든다.
 
 ![](../../.github/images/MySQL/NewModelMenu.png)
 
 <br>
 
-![](../../.github/images/MySQL/ModelTableEditor.png)
-
-<br>
+테이블을 추가해 컬럼과 자료형을 입력한다.
 
 ![](../../.github/images/MySQL/ModelColumnEditor.png)
 
 <br>
 
 
-컬럼 편집창에서 키와 속성을 체크한다.
+컬럼 편집창에서 체크하는 속성은 다음과 같다.
 
 | **약어** | **설명** |
 | --- | --- |
@@ -36,28 +34,35 @@ File, New Model로 모델을 만들고 테이블을 추가해 컬럼을 입력�
 
 <br>
 
+번호 컬럼에는 PK, NN, AI를 체크한다.
+
 ![](../../.github/images/MySQL/ColumnPkAiSetting.png)
 
 <br>
 
+`Foreign Keys` 탭에서 참조할 테이블과 컬럼을 고르고 `On Update`, `On Delete`를 `CASCADE`로 두면 부모의 변경이 자식에 반영된다.
 
-외래키 관계를 만들 때는 `On Update`, `On Delete`를 `cascade`로 지정하면 부모 값 변경이 자식에도 반영된다.
+![](../../.github/images/MySQL/ModelTableEditor.png)
 
 <br>
 
 **Forward Engineer, 모델에서 DB 만들기**
 
-Database 메뉴의 Forward Engineer를 선택하면 모델이 DB 생성 쿼리(SQL Script)로 바뀐다. 과제를 낼 때는 이 쿼리를 복사해 제출한다.
-
 <br>
+
+`Database, Forward Engineer...`를 선택한다.
 
 ![](../../.github/images/MySQL/ForwardEngineerMenu.png)
 
 <br>
 
+모델이 DB 생성 SQL로 바뀐 것을 확인하고 `Next`로 실행한다.
+
 ![](../../.github/images/MySQL/ForwardEngineerScript.png)
 
 <br>
+
+`File, Save Model`로 저장한다.
 
 ![](../../.github/images/MySQL/SaveModelMenu.png)
 
@@ -66,22 +71,19 @@ Database 메뉴의 Forward Engineer를 선택하면 모델이 DB 생성 쿼리(S
 
 **Reverse Engineer, DB에서 모델 만들기**
 
-이미 있는 DB를 열어 Database 메뉴의 Reverse Engineer로 모델을 만든다.
-
 <br>
+
+`Database, Reverse Engineer...`를 선택한다.
 
 ![](../../.github/images/MySQL/ReverseEngineerMenu.png)
 
 <br>
 
+모델로 만들 스키마를 체크하고 `Next`를 누른다.
+
 ![](../../.github/images/MySQL/ReverseEngineerSchema.png)
 
 <br>
-
-![](../../.github/images/MySQL/ModelTableEditor.png)
-
-<br>
-
 
 - 예제 코드: [Book DB 모델](../16_Model/BookDb.mwb)
 - 예제 코드: [지문 DB 모델](../16_Model/FingerprintDb.mwb)
